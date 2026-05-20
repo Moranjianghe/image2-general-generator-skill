@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image 2 General Generator"
+  short_description: "Plan, confirm, and run image 2 generations"
+  default_prompt: "Use $image2-general-generator to draft and confirm an image 2 generation prompt."
